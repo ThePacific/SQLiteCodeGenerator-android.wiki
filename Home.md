@@ -12,9 +12,13 @@ This repository is a code genarator for Android . By using it, you can generate 
 
 # Usage
 * Clone the whole project from github
-* Import the project into IntelliJ (Optionally, you can copy the sources to the Eclipse IDE)
-* Set your own models package, api package and the target directory
+* Import the project into IntelliJ (Optionally, you can copy the sources to eclipse IDE)
+* Set your own models package, api package ,table name format,and the target directory
 * Run the project, and you will see the whole generated codes in the target directory
+
+# Limit
+* For current , you must set a named "id" column as table primary key.
+  For more needs, you need to modify the project by yourself.
 
 # Tech
 *freemarker-2.3.23.jar
