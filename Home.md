@@ -12,6 +12,6 @@ This repository is a code genarator for Android . By using it, you can generate 
 
 # Usage
 * Clone the whole project from github
-* Import the project into IntelliJ (or you can use Eclipse)
+* Import the project into IntelliJ (Optionally, you can copy the sources to the Eclipse IDE)
 * Set your models package, api package and target directory
 * Run the project, and you will see the whole generated codes in target directory
