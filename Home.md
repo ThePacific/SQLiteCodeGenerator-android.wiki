@@ -6,12 +6,16 @@ This repository is a code genarator for Android . By using it, you can generate 
 
 # Features
 * Generate read/write java codes from an existing database file
-* Surpport tables and data views
+* Support tables and data views
 * Generated codes are light,simple,expandable and pluggable
-* Code quantity is less 40% than GreedDao
+* Generated Code quantity is less 40% than GreedDao
 
 # Usage
 * Clone the whole project from github
 * Import the project into IntelliJ (Optionally, you can copy the sources to the Eclipse IDE)
 * Set your own models package, api package and the target directory
 * Run the project, and you will see the whole generated codes in the target directory
+
+# Tech
+*freemarker-2.3.23.jar
+*sqlite-jdbc-3.8.11.2.jar
