@@ -20,6 +20,6 @@ This repository is a code genarator for Android . By using it, you can generate 
 * For current , you must set a named "id" column as table primary key.
   For more needs, you need to modify the project by yourself.
 
-# Tech
-*freemarker-2.3.23.jar
-*sqlite-jdbc-3.8.11.2.jar
+# Dependencies
+* freemarker-2.3.23.jar
+* sqlite-jdbc-3.8.11.2.jar
