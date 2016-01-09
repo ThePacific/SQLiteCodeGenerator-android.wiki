@@ -9,3 +9,9 @@ This repository is a code genarator for Android . By using it, you can generate 
 * Surpport tables and data views
 * Generated codes are light,simple,expandable and pluggable
 * Code quantity is less 40% than GreedDao
+
+# Usage
+* Clone the whole project from github
+* Import the project into IntelliJ (or you can use Eclipse)
+* Set your models package, api package and target directory
+* Run the project, and you will see the whole generated codes in target directory
