@@ -8,7 +8,7 @@ This repository is a code genarator for Android . By using it, you can generate 
 * Generate read/write java codes from an existing database file
 * Support tables and data views
 * Generated codes are light,simple,expandable and pluggable
-* Generated Code quantity is less 40% than GreedDao
+* Code quantity is less 40% than GreedDao
 
 # Usage
 * Clone the whole project from github
