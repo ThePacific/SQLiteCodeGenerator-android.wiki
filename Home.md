@@ -7,4 +7,4 @@ This repository is a code genarator for Android . By using it, you can generate 
 # Features
 * Generate read/write api codes from an existing database file
 * Surpport tables and data views
-* Generated codes are clear ,simple,expandable and pluggable
+* Generated codes are light,simple,expandable and pluggable
