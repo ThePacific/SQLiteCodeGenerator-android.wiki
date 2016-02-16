@@ -1,3 +1,4 @@
+![gif](file:///C:/Users/lizhanyi/Desktop/example.gif)
 # Introduce
 This repository is a code genarator for Android . By using it, you can generate java codes to read/write sqlite
  * This is a standard java application.
